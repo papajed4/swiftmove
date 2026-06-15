@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Moving Insurance | SwiftMove Moving Company</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#d32f2f',
+                        secondary: '#f57c00',
+                        accent: '#2c3e50',
+                        dark: '#2d3748',
+                        light: '#fef9e6',
+                    },
+                    fontFamily: {
+                        'poppins': ['Poppins', 'sans-serif'],
+                        'inter': ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #ffffff 0%, #fef9e6 100%);
+        }
+    </style>
+</head>
+
+<body class="font-inter text-dark bg-white">
+
+    <!-- Navbar -->
+    <nav class="bg-white/95 backdrop-blur-md sticky top-0 z-50 shadow-lg border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-5 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <a href="index.html" class="flex items-center space-x-2 group">
+                    <div class="relative"><i
+                            class="bi bi-truck text-4xl text-primary group-hover:scale-110 transition-transform duration-300"></i><i
+                            class="bi bi-star-fill text-xs text-secondary absolute -top-1 -right-1"></i></div>
+                    <div><span class="font-poppins font-extrabold text-2xl tracking-tight text-accent">Swift<span
+                                class="text-primary">Move</span></span>
+                        <p class="text-[10px] font-semibold text-gray-500 -mt-1">Moving You Forward</p>
+                    </div>
+                </a>
+                <div class="hidden lg:flex items-center space-x-1"><a href="index.html" class="nav-link">Home</a>
+                    <div class="relative group"><button class="nav-link flex items-center gap-1">Services <i
+                                class="bi bi-chevron-down text-xs"></i></button>
+                        <div
+                            class="absolute top-full left-0 w-72 bg-white shadow-2xl rounded-2xl py-3 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50 border border-gray-100">
+                            <div class="grid grid-cols-2 gap-1 px-2"><a href="residential.html"
+                                    class="block px-3 py-2 hover:bg-light hover:text-primary rounded-lg"><i
+                                        class="bi bi-house-door mr-2"></i>Residential</a><a href="commercial.html"
+                                    class="block px-3 py-2 hover:bg-light hover:text-primary rounded-lg"><i
+                                        class="bi bi-building mr-2"></i>Commercial</a><a href="long-distance.html"
+                                    class="block px-3 py-2 hover:bg-light hover:text-primary rounded-lg"><i
+                                        class="bi bi-truck-front mr-2"></i>Long Distance</a><a href="local-moving.html"
+                                    class="block px-3 py-2 hover:bg-light hover:text-primary rounded-lg"><i
+                                        class="bi bi-geo-alt mr-2"></i>Local Moving</a><a href="packing.html"
+                                    class="block px-3 py-2 hover:bg-light hover:text-primary rounded-lg"><i
+                                        class="bi bi-box-seam mr-2"></i>Packing</a><a href="storage.html"
+                                    class="block px-3 py-2 hover:bg-light hover:text-primary rounded-lg"><i
+                                        class="bi bi-archive mr-2"></i>Storage</a><a href="piano-moving.html"
+                                    class="block px-3 py-2 hover:bg-light hover:text-primary rounded-lg"><i
+                                        class="bi bi-music-note-beamed mr-2"></i>Piano Moving</a><a
+                                    href="specialty-items.html"
+                                    class="block px-3 py-2 hover:bg-light hover:text-primary rounded-lg"><i
+                                        class="bi bi-gem mr-2"></i>Specialty Items</a></div>
+                        </div>
+                    </div>
+                    <div class="relative group"><button class="nav-link flex items-center gap-1">Resources <i
+                                class="bi bi-chevron-down text-xs"></i></button>
+                        <div
+                            class="absolute top-full left-0 w-64 bg-white shadow-2xl rounded-2xl py-3 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50 border border-gray-100">
+                            <a href="instant-quote.html" class="block px-5 py-2 hover:bg-light hover:text-primary"><i
+                                    class="bi bi-calculator-fill mr-2"></i>Instant Quote</a><a
+                                href="moving-checklist.html"
+                                class="block px-5 py-2 hover:bg-light hover:text-primary"><i
+                                    class="bi bi-check2-square mr-2"></i>Moving Checklist</a><a href="fleet.html"
+                                class="block px-5 py-2 hover:bg-light hover:text-primary"><i
+                                    class="bi bi-truck mr-2"></i>Our Fleet</a><a href="packing-supplies.html"
+                                class="block px-5 py-2 hover:bg-light hover:text-primary"><i
+                                    class="bi bi-box-seam mr-2"></i>Packing Supplies</a><a href="service-areas.html"
+                                class="block px-5 py-2 hover:bg-light hover:text-primary"><i
+                                    class="bi bi-geo-alt mr-2"></i>Service Areas</a><a href="insurance.html"
+                                class="block px-5 py-2 bg-light text-primary rounded-lg"><i
+                                    class="bi bi-shield-check mr-2"></i>Insurance</a><a href="blog.html"
+                                class="block px-5 py-2 hover:bg-light hover:text-primary"><i
+                                    class="bi bi-newspaper mr-2"></i>Blog</a><a href="faq.html"
+                                class="block px-5 py-2 hover:bg-light hover:text-primary"><i
+                                    class="bi bi-question-circle mr-2"></i>FAQ</a></div>
+                    </div><a href="about.html" class="nav-link">About</a><a href="contact.html"
+                        class="nav-link">Contact</a>
+                </div>
+                <div class="flex items-center gap-3"><a href="tel:[PHONE]"
+                        class="hidden md:flex items-center gap-2 bg-light text-primary px-4 py-2 rounded-full font-semibold hover:bg-primary hover:text-white transition"><i
+                            class="bi bi-telephone-fill"></i><span>[PHONE]</span></a><a href="instant-quote.html"
+                        class="bg-primary text-white px-6 py-2.5 rounded-full font-semibold shadow-lg hover:shadow-xl transition">Free
+                        Estimate</a><button id="mobileMenuToggle"
+                        class="lg:hidden text-2xl text-accent hover:text-primary transition"><i
+                            class="bi bi-list"></i></button></div>
+            </div>
+            <div id="mobileMenu" class="hidden lg:hidden pb-5 flex flex-col space-y-2"><a href="index.html"
+                    class="mobile-nav-link">Home</a><a href="residential.html" class="mobile-nav-link">🏠 Residential
+                    Moving</a><a href="commercial.html" class="mobile-nav-link">🏢 Commercial Moving</a><a
+                    href="packing.html" class="mobile-nav-link">📦 Packing Services</a><a href="storage.html"
+                    class="mobile-nav-link">🗄️ Storage</a><a href="instant-quote.html" class="mobile-nav-link">💰
+                    Instant Quote</a><a href="moving-checklist.html" class="mobile-nav-link">✅ Moving Checklist</a><a
+                    href="fleet.html" class="mobile-nav-link">🚚 Our Fleet</a><a href="packing-supplies.html"
+                    class="mobile-nav-link">📦 Packing Supplies</a><a href="service-areas.html"
+                    class="mobile-nav-link">🗺️ Service Areas</a><a href="insurance.html"
+                    class="mobile-nav-link bg-light text-primary rounded-lg">🛡️ Insurance</a><a href="about.html"
+                    class="mobile-nav-link">📖 About Us</a><a href="blog.html" class="mobile-nav-link">📝 Blog</a><a
+                    href="faq.html" class="mobile-nav-link">❓ FAQ</a><a href="contact.html" class="mobile-nav-link">📞
+                    Contact</a><a href="tel:[PHONE]" class="mobile-nav-link text-primary"><i
+                        class="bi bi-telephone"></i> Call [PHONE]</a></div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="relative overflow-hidden gradient-bg py-20">
+        <div class="max-w-7xl mx-auto px-5 lg:px-8 text-center">
+            <h1 class="font-poppins font-extrabold text-4xl lg:text-5xl text-accent mb-4" data-aos="fade-up">Moving
+                Insurance</h1>
+            <p class="text-gray-600 text-lg max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">Protect your
+                belongings with comprehensive coverage options</p>
+        </div>
+    </section>
+
+    <!-- Coverage Options -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-5 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-light rounded-2xl p-8" data-aos="fade-up">
+                    <div class="flex items-center gap-3 mb-4"><i class="bi bi-shield-check text-4xl text-primary"></i>
+                        <h2 class="font-poppins font-bold text-2xl text-accent">Basic Liability Coverage</h2>
+                    </div>
+                    <p class="text-gray-600 mb-4"><span class="font-bold text-primary">Included at no extra cost</span>
+                        — This coverage is required by law and included with every move.</p>
+                    <ul class="space-y-2 text-gray-600">
+                        <li><i class="bi bi-check-circle-fill text-primary text-sm mr-2"></i>Coverage based on weight:
+                            60¢ per pound per article</li>
+                        <li><i class="bi bi-check-circle-fill text-primary text-sm mr-2"></i>Example: A 10lb lamp is
+                            covered up to $6</li>
+                        <li><i class="bi bi-check-circle-fill text-primary text-sm mr-2"></i>Basic protection for all
+                            items</li>
+                        <li><i class="bi bi-check-circle-fill text-primary text-sm mr-2"></i>No additional cost</li>
+                    </ul>
+                </div>
+                <div class="bg-primary text-white rounded-2xl p-8" data-aos="fade-up" data-aos-delay="50">
+                    <div class="flex items-center gap-3 mb-4"><i class="bi bi-star-fill text-4xl text-white"></i>
+                        <h2 class="font-poppins font-bold text-2xl">Full Value Protection</h2>
+                    </div>
+                    <p class="text-white/90 mb-4"><span class="font-bold">Recommended for peace of mind</span> —
+                        Comprehensive coverage for your belongings.</p>
+                    <ul class="space-y-2 text-white/90">
+                        <li><i class="bi bi-check-circle-fill text-white text-sm mr-2"></i>Repair or replacement value
+                            of damaged items</li>
+                        <li><i class="bi bi-check-circle-fill text-white text-sm mr-2"></i>No weight limitations</li>
+                        <li><i class="bi bi-check-circle-fill text-white text-sm mr-2"></i>Deductible options available
+                        </li>
+                        <li><i class="bi bi-check-circle-fill text-white text-sm mr-2"></i>Additional cost based on
+                            shipment value</li>
+                    </ul>
+                    <p class="mt-4 text-white/80 text-sm">*Cost is typically 1-2% of declared value</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Table -->
+    <section class="py-16 bg-light">
+        <div class="max-w-7xl mx-auto px-5 lg:px-8">
+            <h2 class="font-poppins font-bold text-3xl text-accent text-center mb-8" data-aos="fade-up">Coverage
+                Comparison</h2>
+            <div class="overflow-x-auto">
+                <table class="w-full bg-white rounded-2xl shadow-lg" data-aos="fade-up">
+                    <thead class="bg-primary/10">
+                        <tr>
+                            <th class="p-4 text-left">Feature</th>
+                            <th class="p-4 text-center">Basic Liability</th>
+                            <th class="p-4 text-center">Full Value Protection</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y">
+                        <tr>
+                            <td class="p-4 font-semibold">Cost</td>
+                            <td class="p-4 text-center">Included</td>
+                            <td class="p-4 text-center">Additional Fee</td>
+                        </tr>
+                        <tr>
+                            <td class="p-4 font-semibold">Coverage Basis</td>
+                            <td class="p-4 text-center">60¢ per lb per item</td>
+                            <td class="p-4 text-center">Replacement Value</td>
+                        </tr>
+                        <tr>
+                            <td class="p-4 font-semibold">Deductible</td>
+                            <td class="p-4 text-center">None</td>
+                            <td class="p-4 text-center">Optional</td>
+                        </tr>
+                        <tr>
+                            <td class="p-4 font-semibold">High-Value Items</td>
+                            <td class="p-4 text-center">Not covered beyond weight</td>
+                            <td class="p-4 text-center">Full value with declaration</td>
+                        </tr>
+                        <tr>
+                            <td class="p-4 font-semibold">Best For</td>
+                            <td class="p-4 text-center">Basic moves, low-value items</td>
+                            <td class="p-4 text-center">Valuable belongings, peace of mind</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- High-Value Items -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-5 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right">
+                    <h2 class="font-poppins font-bold text-3xl text-accent mb-4">High-Value Item Coverage</h2>
+                    <p class="text-gray-600 mb-4">For items valued over $100 per pound (artwork, antiques, jewelry,
+                        electronics), we recommend declaring these items separately for full protection.</p>
+                    <ul class="space-y-2 text-gray-600">
+                        <li><i class="bi bi-gem text-primary mr-2"></i> Fine art & paintings</li>
+                        <li><i class="bi bi-music-note-beamed text-primary mr-2"></i> Musical instruments</li>
+                        <li><i class="bi bi-trophy text-primary mr-2"></i> Antiques & collectibles</li>
+                        <li><i class="bi bi-tv text-primary mr-2"></i> High-end electronics</li>
+                        <li><i class="bi bi-journal-bookmark-fill text-primary mr-2"></i> Rare books & documents</li>
+                    </ul>
+                    <div class="mt-6 p-4 bg-light rounded-xl"><i class="bi bi-info-circle text-primary"></i> <span
+                            class="text-sm">High-value items require a separate inventory list. Please notify your move
+                            coordinator.</span></div>
+                </div>
+                <div data-aos="fade-left">
+                    <img src="https://placehold.co/500x400/fef9e6/d32f2f?text=High+Value+Items" alt="High value items"
+                        class="rounded-2xl shadow-xl w-full">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Claims Process -->
+    <section class="py-16 bg-light">
+        <div class="max-w-7xl mx-auto px-5 lg:px-8">
+            <h2 class="font-poppins font-bold text-3xl text-accent text-center mb-8" data-aos="fade-up">How to File a
+                Claim</h2>
+            <div class="grid md:grid-cols-4 gap-6">
+                <div class="text-center" data-aos="fade-up">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl font-bold text-primary">1</span></div>
+                    <h3 class="font-bold">Document Damage</h3>
+                    <p class="text-sm text-gray-500">Take photos of damaged items immediately</p>
+                </div>
+                <div class="text-center" data-aos="fade-up" data-aos-delay="50">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl font-bold text-primary">2</span></div>
+                    <h3 class="font-bold">Report Within 30 Days</h3>
+                    <p class="text-sm text-gray-500">Submit claim within 30 days of delivery</p>
+                </div>
+                <div class="text-center" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl font-bold text-primary">3</span></div>
+                    <h3 class="font-bold">Provide Documentation</h3>
+                    <p class="text-sm text-gray-500">Photos, inventory list, and value estimates</p>
+                </div>
+                <div class="text-center" data-aos="fade-up" data-aos-delay="150">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl font-bold text-primary">4</span></div>
+                    <h3 class="font-bold">Claim Resolution</h3>
+                    <p class="text-sm text-gray-500">We'll process and resolve within 30 days</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-16 bg-white">
+        <div class="max-w-4xl mx-auto px-5">
+            <h2 class="font-poppins font-bold text-3xl text-accent text-center mb-8" data-aos="fade-up">Frequently Asked
+                Questions</h2>
+            <div class="space-y-4">
+                <div class="bg-light p-5 rounded-xl" data-aos="fade-up">
+                    <h3 class="font-bold">Is insurance required for my move?</h3>
+                    <p class="text-gray-600 mt-1">Basic liability coverage is required by law and included. Full Value
+                        Protection is optional but recommended.</p>
+                </div>
+                <div class="bg-light p-5 rounded-xl" data-aos="fade-up" data-aos-delay="50">
+                    <h3 class="font-bold">Does my homeowner's insurance cover moving?</h3>
+                    <p class="text-gray-600 mt-1">Some homeowner policies provide limited coverage. Check with your
+                        insurance provider to understand your coverage during transit.</p>
+                </div>
+                <div class="bg-light p-5 rounded-xl" data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="font-bold">How much does Full Value Protection cost?</h3>
+                    <p class="text-gray-600 mt-1">Typically 1-2% of the declared value of your shipment. A $50,000
+                        shipment would cost approximately $500-$1,000.</p>
+                </div>
+                <div class="bg-light p-5 rounded-xl" data-aos="fade-up" data-aos-delay="150">
+                    <h3 class="font-bold">What items are not covered?</h3>
+                    <p class="text-gray-600 mt-1">Perishable items, plants, pets, and hazardous materials are not
+                        covered. Speak with your move coordinator for specifics.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-16 bg-primary">
+        <div class="max-w-3xl mx-auto px-5 text-center">
+            <h2 class="font-poppins font-bold text-3xl text-white mb-4">Questions About Insurance?</h2>
+            <p class="text-white/90 mb-8">Our moving specialists can help you choose the right coverage</p>
+            <div class="flex gap-4 justify-center">
+                <a href="contact.html"
+                    class="bg-white text-primary px-8 py-3 rounded-full font-bold hover:shadow-xl transition">Contact Us
+                    →</a>
+                <a href="tel:[PHONE]"
+                    class="border-2 border-white text-white px-8 py-3 rounded-full font-bold hover:bg-white hover:text-primary transition">Call
+                    [PHONE]</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-accent text-white pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-5 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+                <div>
+                    <div class="flex items-center gap-2 mb-4"><i class="bi bi-truck text-3xl text-primary"></i><span
+                            class="font-poppins font-bold text-2xl">Swift<span class="text-primary">Move</span></span>
+                    </div>
+                    <p class="text-gray-300 text-sm">Reliable moving services since 2012. Veteran-owned and operated.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-poppins font-bold text-lg mb-4">Contact Info</h4>
+                    <ul class="space-y-2 text-gray-300 text-sm">
+                        <li><i class="bi bi-telephone mr-2"></i> [PHONE]</li>
+                        <li><i class="bi bi-envelope mr-2"></i> [EMAIL]</li>
+                        <li><i class="bi bi-geo-alt mr-2"></i> [ADDRESS]</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-poppins font-bold text-lg mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-300 text-sm">
+                        <li><a href="about.html" class="hover:text-primary">About Us</a></li>
+                        <li><a href="faq.html" class="hover:text-primary">FAQ</a></li>
+                        <li><a href="terms.html" class="hover:text-primary">Terms of Service</a></li>
+                        <li><a href="privacy.html" class="hover:text-primary">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-poppins font-bold text-lg mb-4">Newsletter</h4>
+                    <div class="flex"><input type="email" placeholder="Your email"
+                            class="flex-1 px-3 py-2 rounded-l-lg text-dark"><button
+                            class="bg-primary px-4 rounded-r-lg">→</button></div>
+                </div>
+            </div>
+            <div class="border-t border-white/20 mt-8 pt-6 text-center text-gray-400 text-sm">
+                <p>© 2025 SwiftMove Moving Company. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <a href="tel:[PHONE]"
+        class="fixed bottom-6 right-6 bg-primary text-white p-4 rounded-full shadow-2xl hover:bg-primary-dark transition z-50"><i
+            class="bi bi-telephone-fill text-xl"></i></a>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>AOS.init({ duration: 800, once: true }); const toggleBtn = document.getElementById('mobileMenuToggle'); const mobileMenu = document.getElementById('mobileMenu'); if (toggleBtn) toggleBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));</script>
+</body>
+
+</html>

@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>About Us | SwiftMove Moving Company</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#d32f2f',
+                        secondary: '#f57c00',
+                        accent: '#2c3e50',
+                        dark: '#2d3748',
+                        light: '#fef9e6',
+                    },
+                    fontFamily: {
+                        'poppins': ['Poppins', 'sans-serif'],
+                        'inter': ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #ffffff 0%, #fef9e6 100%);
+        }
+    </style>
+</head>
+
+<body class="font-inter text-dark bg-white">
+
+    <!-- Navbar (same as contact.html) -->
+    <nav class="bg-white/95 backdrop-blur-md sticky top-0 z-50 shadow-lg border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-5 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <a href="index.html" class="flex items-center space-x-2 group">
+                    <div class="relative"><i
+                            class="bi bi-truck text-4xl text-primary group-hover:scale-110 transition-transform duration-300"></i><i
+                            class="bi bi-star-fill text-xs text-secondary absolute -top-1 -right-1"></i></div>
+                    <div><span class="font-poppins font-extrabold text-2xl tracking-tight text-accent">Swift<span
+                                class="text-primary">Move</span></span>
+                        <p class="text-[10px] font-semibold text-gray-500 -mt-1">Moving You Forward</p>
+                    </div>
+                </a>
+                <div class="hidden lg:flex items-center space-x-1"><a href="index.html" class="nav-link">Home</a>
+                    <div class="relative group"><button class="nav-link flex items-center gap-1">Services <i
+                                class="bi bi-chevron-down text-xs"></i></button>
+                        <div
+                            class="absolute top-full left-0 w-72 bg-white shadow-2xl rounded-2xl py-3 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50 border border-gray-100">
+                            <div class="grid grid-cols-2 gap-1 px-2"><a href="residential.html"
+                                    class="block px-3 py-2 hover:bg-light hover:text-primary rounded-lg"><i
+                                        class="bi bi-house-door mr-2"></i>Residential</a><a href="commercial.html"
+                                    class="block px-3 py-2 hover:bg-light hover:text-primary rounded-lg"><i
+                                        class="bi bi-building mr-2"></i>Commercial</a><a href="long-distance.html"
+                                    class="block px-3 py-2 hover:bg-light hover:text-primary rounded-lg"><i
+                                        class="bi bi-truck-front mr-2"></i>Long Distance</a><a href="local-moving.html"
+                                    class="block px-3 py-2 hover:bg-light hover:text-primary rounded-lg"><i
+                                        class="bi bi-geo-alt mr-2"></i>Local Moving</a><a href="packing.html"
+                                    class="block px-3 py-2 hover:bg-light hover:text-primary rounded-lg"><i
+                                        class="bi bi-box-seam mr-2"></i>Packing</a><a href="storage.html"
+                                    class="block px-3 py-2 hover:bg-light hover:text-primary rounded-lg"><i
+                                        class="bi bi-archive mr-2"></i>Storage</a><a href="piano-moving.html"
+                                    class="block px-3 py-2 hover:bg-light hover:text-primary rounded-lg"><i
+                                        class="bi bi-music-note-beamed mr-2"></i>Piano Moving</a><a
+                                    href="specialty-items.html"
+                                    class="block px-3 py-2 hover:bg-light hover:text-primary rounded-lg"><i
+                                        class="bi bi-gem mr-2"></i>Specialty Items</a></div>
+                        </div>
+                    </div>
+                    <div class="relative group"><button class="nav-link flex items-center gap-1">Resources <i
+                                class="bi bi-chevron-down text-xs"></i></button>
+                        <div
+                            class="absolute top-full left-0 w-64 bg-white shadow-2xl rounded-2xl py-3 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50 border border-gray-100">
+                            <a href="instant-quote.html" class="block px-5 py-2 hover:bg-light hover:text-primary"><i
+                                    class="bi bi-calculator-fill mr-2"></i>Instant Quote</a><a
+                                href="moving-checklist.html"
+                                class="block px-5 py-2 hover:bg-light hover:text-primary"><i
+                                    class="bi bi-check2-square mr-2"></i>Moving Checklist</a><a href="fleet.html"
+                                class="block px-5 py-2 hover:bg-light hover:text-primary"><i
+                                    class="bi bi-truck mr-2"></i>Our Fleet</a><a href="packing-supplies.html"
+                                class="block px-5 py-2 hover:bg-light hover:text-primary"><i
+                                    class="bi bi-box-seam mr-2"></i>Packing Supplies</a><a href="service-areas.html"
+                                class="block px-5 py-2 hover:bg-light hover:text-primary"><i
+                                    class="bi bi-geo-alt mr-2"></i>Service Areas</a><a href="blog.html"
+                                class="block px-5 py-2 hover:bg-light hover:text-primary"><i
+                                    class="bi bi-newspaper mr-2"></i>Blog</a><a href="faq.html"
+                                class="block px-5 py-2 hover:bg-light hover:text-primary"><i
+                                    class="bi bi-question-circle mr-2"></i>FAQ</a></div>
+                    </div><a href="about.html" class="nav-link active">About</a><a href="contact.html"
+                        class="nav-link">Contact</a>
+                </div>
+                <div class="flex items-center gap-3"><a href="tel:[PHONE]"
+                        class="hidden md:flex items-center gap-2 bg-light text-primary px-4 py-2 rounded-full font-semibold hover:bg-primary hover:text-white transition"><i
+                            class="bi bi-telephone-fill"></i><span>[PHONE]</span></a><a href="instant-quote.html"
+                        class="bg-primary text-white px-6 py-2.5 rounded-full font-semibold shadow-lg hover:shadow-xl transition">Free
+                        Estimate</a><button id="mobileMenuToggle"
+                        class="lg:hidden text-2xl text-accent hover:text-primary transition"><i
+                            class="bi bi-list"></i></button></div>
+            </div>
+            <div id="mobileMenu" class="hidden lg:hidden pb-5 flex flex-col space-y-2"><a href="index.html"
+                    class="mobile-nav-link">Home</a><a href="residential.html" class="mobile-nav-link">🏠 Residential
+                    Moving</a><a href="commercial.html" class="mobile-nav-link">🏢 Commercial Moving</a><a
+                    href="packing.html" class="mobile-nav-link">📦 Packing Services</a><a href="storage.html"
+                    class="mobile-nav-link">🗄️ Storage</a><a href="instant-quote.html" class="mobile-nav-link">💰
+                    Instant Quote</a><a href="moving-checklist.html" class="mobile-nav-link">✅ Moving Checklist</a><a
+                    href="fleet.html" class="mobile-nav-link">🚚 Our Fleet</a><a href="packing-supplies.html"
+                    class="mobile-nav-link">📦 Packing Supplies</a><a href="service-areas.html"
+                    class="mobile-nav-link">🗺️ Service Areas</a><a href="about.html"
+                    class="mobile-nav-link bg-light text-primary rounded-lg">📖 About Us</a><a href="blog.html"
+                    class="mobile-nav-link">📝 Blog</a><a href="faq.html" class="mobile-nav-link">❓ FAQ</a><a
+                    href="contact.html" class="mobile-nav-link">📞 Contact</a><a href="tel:[PHONE]"
+                    class="mobile-nav-link text-primary"><i class="bi bi-telephone"></i> Call [PHONE]</a></div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="relative overflow-hidden gradient-bg py-20">
+        <div class="max-w-7xl mx-auto px-5 lg:px-8 text-center">
+            <h1 class="font-poppins font-extrabold text-4xl lg:text-5xl text-accent mb-4" data-aos="fade-up">About
+                SwiftMove</h1>
+            <p class="text-gray-600 text-lg max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">Moving families
+                and businesses since 2012 with care, integrity, and excellence.</p>
+        </div>
+    </section>
+
+    <!-- Story Section -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-5 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right"><img src="https://placehold.co/600x500/fef9e6/d32f2f?text=SwiftMove+Team"
+                        alt="SwiftMove team" class="rounded-2xl shadow-xl w-full"></div>
+                <div data-aos="fade-left">
+                    <h2 class="font-poppins font-bold text-3xl text-accent mb-4">Our Story</h2>
+                    <p class="text-gray-600 mb-4">SwiftMove Moving Company was founded in 2012 by a team of veterans who
+                        saw a need for reliable, honest moving services. What started as a single truck has grown into a
+                        trusted moving company serving thousands of families and businesses.</p>
+                    <p class="text-gray-600 mb-4">Our mission is simple: make moving stress-free. We believe in
+                        transparent pricing, exceptional service, and treating every customer like family.</p>
+                    <div class="flex gap-4 mt-6">
+                        <div class="text-center"><span class="text-3xl font-bold text-primary">10,000+</span>
+                            <p class="text-sm text-gray-500">Moves Completed</p>
+                        </div>
+                        <div class="text-center"><span class="text-3xl font-bold text-primary">98%</span>
+                            <p class="text-sm text-gray-500">Satisfaction Rate</p>
+                        </div>
+                        <div class="text-center"><span class="text-3xl font-bold text-primary">10+</span>
+                            <p class="text-sm text-gray-500">Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="py-16 bg-light">
+        <div class="max-w-7xl mx-auto px-5 lg:px-8 text-center">
+            <h2 class="font-poppins font-bold text-3xl text-accent mb-4" data-aos="fade-up">Our Core Values</h2>
+            <p class="text-gray-500 mb-12" data-aos="fade-up">The principles that guide everything we do</p>
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="bg-white p-6 rounded-xl" data-aos="fade-up"><i
+                        class="bi bi-shield-check text-4xl text-primary"></i>
+                    <h3 class="font-bold text-xl mt-3">Integrity</h3>
+                    <p class="text-gray-500 text-sm mt-2">Honest pricing, no hidden fees</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl" data-aos="fade-up" data-aos-delay="50"><i
+                        class="bi bi-star-fill text-4xl text-primary"></i>
+                    <h3 class="font-bold text-xl mt-3">Excellence</h3>
+                    <p class="text-gray-500 text-sm mt-2">Going above and beyond</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl" data-aos="fade-up" data-aos-delay="100"><i
+                        class="bi bi-heart-fill text-4xl text-primary"></i>
+                    <h3 class="font-bold text-xl mt-3">Compassion</h3>
+                    <p class="text-gray-500 text-sm mt-2">Treating customers like family</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl" data-aos="fade-up" data-aos-delay="150"><i
+                        class="bi bi-people-fill text-4xl text-primary"></i>
+                    <h3 class="font-bold text-xl mt-3">Community</h3>
+                    <p class="text-gray-500 text-sm mt-2">Supporting local neighborhoods</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Veterans Section -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-5 lg:px-8">
+            <div class="bg-primary/10 rounded-3xl p-10 text-center"><i
+                    class="bi bi-flag-fill text-5xl text-primary"></i>
+                <h2 class="font-poppins font-bold text-3xl text-accent mt-4">Veteran-Owned & Operated</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto mt-4">SwiftMove is proud to be a veteran-owned business. We
+                    understand discipline, attention to detail, and the importance of keeping promises. We extend a
+                    special discount to all active military, veterans, and first responders.</p><a href="contact.html"
+                    class="inline-block mt-6 bg-primary text-white px-6 py-3 rounded-full font-semibold hover:bg-primary-dark transition">Learn
+                    About Our Discount →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="py-16 bg-light">
+        <div class="max-w-7xl mx-auto px-5 lg:px-8 text-center">
+            <h2 class="font-poppins font-bold text-3xl text-accent mb-4" data-aos="fade-up">Meet Our Leadership</h2>
+            <p class="text-gray-500 mb-12" data-aos="fade-up">Dedicated professionals committed to your move</p>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-xl p-6" data-aos="fade-up"><img
+                        src="https://placehold.co/200x200/fef9e6/d32f2f?text=Mike+R." alt="Mike R."
+                        class="w-32 h-32 rounded-full mx-auto mb-4">
+                    <h3 class="font-bold text-xl">Mike Rodriguez</h3>
+                    <p class="text-primary text-sm">Founder & CEO</p>
+                    <p class="text-gray-500 text-sm mt-2">Veteran, 15+ years in moving industry</p>
+                </div>
+                <div class="bg-white rounded-xl p-6" data-aos="fade-up" data-aos-delay="50"><img
+                        src="https://placehold.co/200x200/fef9e6/d32f2f?text=Sarah+C." alt="Sarah C."
+                        class="w-32 h-32 rounded-full mx-auto mb-4">
+                    <h3 class="font-bold text-xl">Sarah Chen</h3>
+                    <p class="text-primary text-sm">Operations Director</p>
+                    <p class="text-gray-500 text-sm mt-2">10+ years logistics experience</p>
+                </div>
+                <div class="bg-white rounded-xl p-6" data-aos="fade-up" data-aos-delay="100"><img
+                        src="https://placehold.co/200x200/fef9e6/d32f2f?text=James+W." alt="James W."
+                        class="w-32 h-32 rounded-full mx-auto mb-4">
+                    <h3 class="font-bold text-xl">James Williams</h3>
+                    <p class="text-primary text-sm">Customer Experience Lead</p>
+                    <p class="text-gray-500 text-sm mt-2">Dedicated to customer satisfaction</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-16 bg-primary">
+        <div class="max-w-3xl mx-auto px-5 text-center">
+            <h2 class="font-poppins font-bold text-3xl text-white mb-4">Ready to Experience the SwiftMove Difference?
+            </h2>
+            <p class="text-white/90 mb-8">Get your free quote today and see why thousands trust us with their moves.</p>
+            <a href="instant-quote.html"
+                class="inline-block bg-white text-primary px-8 py-3 rounded-full font-bold hover:shadow-xl transition">Get
+                Free Quote →</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-accent text-white pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-5 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+                <div>
+                    <div class="flex items-center gap-2 mb-4"><i class="bi bi-truck text-3xl text-primary"></i><span
+                            class="font-poppins font-bold text-2xl">Swift<span class="text-primary">Move</span></span>
+                    </div>
+                    <p class="text-gray-300 text-sm">Reliable moving services since 2012. Veteran-owned and operated.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-poppins font-bold text-lg mb-4">Contact Info</h4>
+                    <ul class="space-y-2 text-gray-300 text-sm">
+                        <li><i class="bi bi-telephone mr-2"></i> [PHONE]</li>
+                        <li><i class="bi bi-envelope mr-2"></i> [EMAIL]</li>
+                        <li><i class="bi bi-geo-alt mr-2"></i> [ADDRESS]</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-poppins font-bold text-lg mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-300 text-sm">
+                        <li><a href="about.html" class="hover:text-primary">About Us</a></li>
+                        <li><a href="faq.html" class="hover:text-primary">FAQ</a></li>
+                        <li><a href="terms.html" class="hover:text-primary">Terms of Service</a></li>
+                        <li><a href="privacy.html" class="hover:text-primary">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-poppins font-bold text-lg mb-4">Newsletter</h4>
+                    <div class="flex"><input type="email" placeholder="Your email"
+                            class="flex-1 px-3 py-2 rounded-l-lg text-dark"><button
+                            class="bg-primary px-4 rounded-r-lg">→</button></div>
+                </div>
+            </div>
+            <div class="border-t border-white/20 mt-8 pt-6 text-center text-gray-400 text-sm">
+                <p>© 2025 SwiftMove Moving Company. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="tel:[PHONE]"
+        class="fixed bottom-6 right-6 bg-primary text-white p-4 rounded-full shadow-2xl hover:bg-primary-dark transition z-50"><i
+            class="bi bi-telephone-fill text-xl"></i></a>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>AOS.init({ duration: 800, once: true }); const toggleBtn = document.getElementById('mobileMenuToggle'); const mobileMenu = document.getElementById('mobileMenu'); if (toggleBtn) toggleBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));</script>
+</body>
+
+</html>

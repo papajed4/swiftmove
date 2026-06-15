@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Local Moving Services | SwiftMove Moving Company</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#d32f2f',
+                        secondary: '#f57c00',
+                        accent: '#2c3e50',
+                        dark: '#2d3748',
+                        light: '#fef9e6',
+                    },
+                    fontFamily: {
+                        'poppins': ['Poppins', 'sans-serif'],
+                        'inter': ['Inter', 'sans-serif'],
+                    },
+                    animation: {
+                        'float': 'float 3s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom Premium CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #ffffff 0%, #fef9e6 100%);
+        }
+
+        .benefit-card {
+            transition: all 0.3s ease;
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -12px rgba(0, 0, 0, 0.1);
+        }
+
+        .pricing-card {
+            transition: all 0.3s ease;
+        }
+
+        .pricing-card:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+
+<body class="font-inter text-dark bg-white">
+
+    <!-- ==================== NAVBAR ==================== -->
+    <nav class="bg-white/95 backdrop-blur-md sticky top-0 z-50 shadow-lg border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-5 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <!-- Logo -->
+                <a href="index.html" class="flex items-center space-x-2 group">
+                    <div class="relative">
+                        <i
+                            class="bi bi-truck text-4xl text-primary group-hover:scale-110 transition-transform duration-300"></i>
+                        <i class="bi bi-star-fill text-xs text-secondary absolute -top-1 -right-1"></i>
+                    </div>
+                    <div>
+                        <span class="font-poppins font-extrabold text-2xl tracking-tight text-accent">Swift<span
+                                class="text-primary">Move</span></span>
+                        <p class="text-[10px] font-semibold text-gray-500 -mt-1">Moving You Forward</p>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden lg:flex items-center space-x-1">
+                    <a href="index.html" class="nav-link">Home</a>
+
+                    <!-- Services Dropdown -->
+                    <div class="relative group">
+                        <button class="nav-link active flex items-center gap-1">Services <i
+                                class="bi bi-chevron-down text-xs transition-transform group-hover:rotate-180"></i></button>
+                        <div
+                            class="absolute top-full left-0 w-72 bg-white shadow-2xl rounded-2xl py-3 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50 border border-gray-100">
+                            <div class="grid grid-cols-2 gap-1 px-2">
+                                <a href="residential.html"
+                                    class="block px-3 py-2 hover:bg-light hover:text-primary rounded-lg transition"><i
+                                        class="bi bi-house-door mr-2"></i>Residential</a>
+                                <a href="commercial.html"
+                                    class="block px-3 py-2 hover:bg-light hover:text-primary rounded-lg transition"><i
+                                        class="bi bi-building mr-2"></i>Commercial</a>
+                                <a href="long-distance.html"
+                                    class="block px-3 py-2 hover:bg-light hover:text-primary rounded-lg transition"><i
+                                        class="bi bi-truck-front mr-2"></i>Long Distance</a>
+                                <a href="local-moving.html"
+                                    class="block px-3 py-2 bg-light text-primary rounded-lg transition"><i
+                                        class="bi bi-geo-alt mr-2"></i>Local Moving</a>
+                                <a href="packing.html"
+                                    class="block px-3 py-2 hover:bg-light hover:text-primary rounded-lg transition"><i
+                                        class="bi bi-box-seam mr-2"></i>Packing & Unpacking</a>
+                                <a href="storage.html"
+                                    class="block px-3 py-2 hover:bg-light hover:text-primary rounded-lg transition"><i
+                                        class="bi bi-archive mr-2"></i>Storage</a>
+                                <a href="piano-moving.html"
+                                    class="block px-3 py-2 hover:bg-light hover:text-primary rounded-lg transition"><i
+                                        class="bi bi-music-note-beamed mr-2"></i>Piano Moving</a>
+                                <a href="specialty-items.html"
+                                    class="block px-3 py-2 hover:bg-light hover:text-primary rounded-lg transition"><i
+                                        class="bi bi-gem mr-2"></i>Specialty Items</a>
+                                <a href="senior-move.html"
+                                    class="block px-3 py-2 hover:bg-light hover:text-primary rounded-lg transition"><i
+                                        class="bi bi-person-walking mr-2"></i>Senior Move</a>
+                                <a href="student-moving.html"
+                                    class="block px-3 py-2 hover:bg-light hover:text-primary rounded-lg transition"><i
+                                        class="bi bi-backpack mr-2"></i>Student Moving</a>
+                                <a href="appliance-moving.html"
+                                    class="block px-3 py-2 hover:bg-light hover:text-primary rounded-lg transition"><i
+                                        class="bi bi-fridge mr-2"></i>Appliance Moving</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Resources Dropdown -->
+                    <div class="relative group">
+                        <button class="nav-link flex items-center gap-1">Resources <i
+                                class="bi bi-chevron-down text-xs transition-transform group-hover:rotate-180"></i></button>
+                        <div
+                            class="absolute top-full left-0 w-64 bg-white shadow-2xl rounded-2xl py-3 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50 border border-gray-100">
+                            <a href="instant-quote.html"
+                                class="block px-5 py-2 hover:bg-light hover:text-primary transition"><i
+                                    class="bi bi-calculator-fill mr-2"></i>Instant Quote</a>
+                            <a href="moving-checklist.html"
+                                class="block px-5 py-2 hover:bg-light hover:text-primary transition"><i
+                                    class="bi bi-check2-square mr-2"></i>Moving Checklist</a>
+                            <a href="fleet.html" class="block px-5 py-2 hover:bg-light hover:text-primary transition"><i
+                                    class="bi bi-truck mr-2"></i>Truck Fleet Gallery</a>
+                            <a href="packing-supplies.html"
+                                class="block px-5 py-2 hover:bg-light hover:text-primary transition"><i
+                                    class="bi bi-box-seam mr-2"></i>Packing Supplies</a>
+                            <a href="service-areas.html"
+                                class="block px-5 py-2 hover:bg-light hover:text-primary transition"><i
+                                    class="bi bi-geo-alt mr-2"></i>Service Areas</a>
+                            <a href="blog.html" class="block px-5 py-2 hover:bg-light hover:text-primary transition"><i
+                                    class="bi bi-newspaper mr-2"></i>Moving Tips</a>
+                            <a href="faq.html" class="block px-5 py-2 hover:bg-light hover:text-primary transition"><i
+                                    class="bi bi-question-circle mr-2"></i>FAQ</a>
+                        </div>
+                    </div>
+
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </div>
+
+                <!-- CTA Buttons -->
+                <div class="flex items-center gap-3">
+                    <a href="tel:[PHONE]"
+                        class="hidden md:flex items-center gap-2 bg-light text-primary px-4 py-2 rounded-full font-semibold hover:bg-primary hover:text-white transition-all duration-300">
+                        <i class="bi bi-telephone-fill"></i>
+                        <span>[PHONE]</span>
+                    </a>
+                    <a href="instant-quote.html"
+                        class="btn-premium bg-primary text-white px-6 py-2.5 rounded-full font-semibold shadow-lg hover:shadow-xl transition-all">
+                        Free Estimate
+                    </a>
+                    <button id="mobileMenuToggle" class="lg:hidden text-2xl text-accent hover:text-primary transition">
+                        <i class="bi bi-list"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobileMenu" class="hidden lg:hidden pb-5 flex flex-col space-y-2 max-h-[70vh] overflow-y-auto">
+                <a href="index.html" class="mobile-nav-link">Home</a>
+                <div class="font-semibold text-primary text-sm px-3 pt-2">MOVING SERVICES</div>
+                <a href="residential.html" class="mobile-nav-link pl-6">🏠 Residential Moving</a>
+                <a href="commercial.html" class="mobile-nav-link pl-6">🏢 Commercial Moving</a>
+                <a href="long-distance.html" class="mobile-nav-link pl-6">🚛 Long Distance Moving</a>
+                <a href="local-moving.html" class="mobile-nav-link pl-6 bg-light text-primary rounded-lg">📍 Local
+                    Moving</a>
+                <a href="packing.html" class="mobile-nav-link pl-6">📦 Packing & Unpacking</a>
+                <a href="storage.html" class="mobile-nav-link pl-6">🗄️ Storage Services</a>
+                <a href="piano-moving.html" class="mobile-nav-link pl-6">🎹 Piano Moving</a>
+                <a href="specialty-items.html" class="mobile-nav-link pl-6">🖼️ Specialty Items</a>
+                <a href="senior-move.html" class="mobile-nav-link pl-6">👵 Senior Move Management</a>
+                <a href="student-moving.html" class="mobile-nav-link pl-6">🎓 Student Moving</a>
+                <a href="appliance-moving.html" class="mobile-nav-link pl-6">🔌 Appliance Moving</a>
+                <div class="font-semibold text-primary text-sm px-3 pt-3">RESOURCES</div>
+                <a href="instant-quote.html" class="mobile-nav-link pl-6">💰 Instant Quote</a>
+                <a href="moving-checklist.html" class="mobile-nav-link pl-6">✅ Moving Checklist</a>
+                <a href="fleet.html" class="mobile-nav-link pl-6">🚚 Truck Fleet Gallery</a>
+                <a href="packing-supplies.html" class="mobile-nav-link pl-6">📦 Packing Supplies Store</a>
+                <a href="service-areas.html" class="mobile-nav-link pl-6">🗺️ Service Areas</a>
+                <a href="blog.html" class="mobile-nav-link pl-6">📝 Moving Tips Blog</a>
+                <a href="faq.html" class="mobile-nav-link pl-6">❓ FAQ</a>
+                <a href="about.html" class="mobile-nav-link pl-6">📖 About Us</a>
+                <a href="contact.html" class="mobile-nav-link pl-6">📞 Contact</a>
+                <a href="tel:[PHONE]" class="mobile-nav-link text-primary font-bold"><i class="bi bi-telephone"></i>
+                    Call [PHONE]</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==================== PAGE HEADER ==================== -->
+    <section class="relative overflow-hidden gradient-bg py-20">
+        <div class="max-w-7xl mx-auto px-5 lg:px-8 text-center relative z-10">
+            <div class="inline-flex items-center gap-2 bg-primary/10 px-4 py-2 rounded-full mb-6" data-aos="fade-up">
+                <i class="bi bi-geo-alt-fill text-primary"></i>
+                <span class="text-primary font-semibold text-sm">Your Neighborhood Moving Experts</span>
+            </div>
+            <h1 class="font-poppins font-extrabold text-4xl lg:text-5xl text-accent mb-4" data-aos="fade-up"
+                data-aos-delay="100">Local Moving Services</h1>
+            <p class="text-gray-600 text-lg max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="200">
+                Fast, affordable, and reliable moves within your city. Same-day and next-day availability.
+            </p>
+        </div>
+    </section>
+
+    <!-- ==================== OVERVIEW ==================== -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-5 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right">
+                    <img src="https://placehold.co/600x450/fef9e6/d32f2f?text=Local+Moving+Team" alt="Local moving team"
+                        class="rounded-2xl shadow-xl w-full">
+                </div>
+                <div data-aos="fade-left">
+                    <h2 class="font-poppins font-bold text-3xl text-accent mb-4">Fast, Flexible Local Moves</h2>
+                    <p class="text-gray-600 mb-4">Moving within the same city? SwiftMove makes local moves quick,
+                        affordable, and stress-free. Our team knows your neighborhood and can navigate even the tightest
+                        streets and apartment buildings.</p>
+                    <p class="text-gray-600 mb-6">With flexible scheduling, including same-day and weekend availability,
+                        we work around your timeline. Hourly rates mean you only pay for the time you need.</p>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="bg-light px-4 py-2 rounded-full text-sm font-semibold"><i
+                                class="bi bi-check-lg text-primary mr-1"></i>Same-Day Available</span>
+                        <span class="bg-light px-4 py-2 rounded-full text-sm font-semibold"><i
+                                class="bi bi-check-lg text-primary mr-1"></i>Hourly Rates</span>
+                        <span class="bg-light px-4 py-2 rounded-full text-sm font-semibold"><i
+                                class="bi bi-check-lg text-primary mr-1"></i>No Mileage Fees</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== BENEFITS ==================== -->
+    <section class="py-16 bg-light">
+        <div class="max-w-7xl mx-auto px-5 lg:px-8">
+            <div class="text-center mb-12" data-aos="fade-up">
+                <h2 class="font-poppins font-bold text-3xl lg:text-4xl text-accent">Why Choose Local Moving?</h2>
+                <p class="text-gray-500 mt-3">Benefits of moving with a local expert</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-xl text-center benefit-card" data-aos="fade-up">
+                    <i class="bi bi-clock-history text-4xl text-primary"></i>
+                    <h3 class="font-bold text-xl mt-3">Flexible Scheduling</h3>
+                    <p class="text-gray-500 mt-2">Same-day, next-day, or weekend moves available</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl text-center benefit-card" data-aos="fade-up" data-aos-delay="50">
+                    <i class="bi bi-calculator-fill text-4xl text-primary"></i>
+                    <h3 class="font-bold text-xl mt-3">Hourly Rates</h3>
+                    <p class="text-gray-500 mt-2">Pay only for the time you need, no hidden fees</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl text-center benefit-card" data-aos="fade-up" data-aos-delay="100">
+                    <i class="bi bi-map text-4xl text-primary"></i>
+                    <h3 class="font-bold text-xl mt-3">Local Knowledge</h3>
+                    <p class="text-gray-500 mt-2">We know parking, building regulations, and shortcuts</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl text-center benefit-card" data-aos="fade-up" data-aos-delay="150">
+                    <i class="bi bi-truck text-4xl text-primary"></i>
+                    <h3 class="font-bold text-xl mt-3">Smaller Trucks Available</h3>
+                    <p class="text-gray-500 mt-2">Perfect for tight streets and apartment complexes</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl text-center benefit-card" data-aos="fade-up" data-aos-delay="200">
+                    <i class="bi bi-person-walking text-4xl text-primary"></i>
+                    <h3 class="font-bold text-xl mt-3">One Trip Only</h3>
+                    <p class="text-gray-500 mt-2">No multiple trips — we get it done in one go</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl text-center benefit-card" data-aos="fade-up" data-aos-delay="250">
+                    <i class="bi bi-house-check text-4xl text-primary"></i>
+                    <h3 class="font-bold text-xl mt-3">Stress-Free Setup</h3>
+                    <p class="text-gray-500 mt-2">We place furniture exactly where you want it</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PRICING ==================== -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-5 lg:px-8">
+            <div class="text-center mb-12" data-aos="fade-up">
+                <h2 class="font-poppins font-bold text-3xl lg:text-4xl text-accent">Local Moving Rates</h2>
+                <p class="text-gray-500 mt-3">Transparent hourly pricing — no surprises</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6 max-w-4xl mx-auto">
+                <div class="bg-light p-6 rounded-xl text-center pricing-card" data-aos="fade-up">
+                    <h3 class="font-bold text-xl">2 Movers</h3>
+                    <p class="text-4xl font-bold text-primary mt-2">$129<span class="text-lg text-gray-500">/hour</span>
+                    </p>
+                    <p class="text-sm text-gray-500 mt-2">Perfect for studios & 1-bedroom apartments</p>
+                </div>
+                <div class="bg-primary text-white p-6 rounded-xl text-center pricing-card" data-aos="fade-up"
+                    data-aos-delay="50">
+                    <h3 class="font-bold text-xl">3 Movers</h3>
+                    <p class="text-4xl font-bold mt-2">$179<span class="text-lg text-white/80">/hour</span></p>
+                    <p class="text-sm text-white/80 mt-2">Ideal for 2-3 bedroom homes</p>
+                </div>
+                <div class="bg-light p-6 rounded-xl text-center pricing-card" data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="font-bold text-xl">4+ Movers</h3>
+                    <p class="text-4xl font-bold text-primary mt-2">$229<span class="text-lg text-gray-500">/hour</span>
+                    </p>
+                    <p class="text-sm text-gray-500 mt-2">Best for large homes & commercial moves</p>
+                </div>
+            </div>
+            <p class="text-center text-gray-500 text-sm mt-6" data-aos="fade-up">*2-hour minimum. Includes truck, fuel,
+                and equipment. No hidden fees.</p>
+        </div>
+    </section>
+
+    <!-- ==================== WHAT'S INCLUDED ==================== -->
+    <section class="py-16 bg-light">
+        <div class="max-w-7xl mx-auto px-5 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right">
+                    <h2 class="font-poppins font-bold text-3xl text-accent mb-4">What's Included in Your Local Move</h2>
+                    <ul class="space-y-3">
+                        <li class="flex gap-3"><i
+                                class="bi bi-check-circle-fill text-primary text-xl"></i><span><strong>Professional
+                                    Moving Team</strong> - Trained, uniformed movers</span></li>
+                        <li class="flex gap-3"><i
+                                class="bi bi-check-circle-fill text-primary text-xl"></i><span><strong>Fully Equipped
+                                    Truck</strong> - Right-sized truck for your move</span></li>
+                        <li class="flex gap-3"><i
+                                class="bi bi-check-circle-fill text-primary text-xl"></i><span><strong>Furniture Pads &
+                                    Blankets</strong> - Protection for all furniture</span></li>
+                        <li class="flex gap-3"><i
+                                class="bi bi-check-circle-fill text-primary text-xl"></i><span><strong>Moving Dollies &
+                                    Equipment</strong> - Efficient loading and unloading</span></li>
+                        <li class="flex gap-3"><i
+                                class="bi bi-check-circle-fill text-primary text-xl"></i><span><strong>Furniture
+                                    Disassembly/Reassembly</strong> - Beds, tables, and more</span></li>
+                        <li class="flex gap-3"><i
+                                class="bi bi-check-circle-fill text-primary text-xl"></i><span><strong>Basic Liability
+                                    Coverage</strong> - Included with every move</span></li>
+                        <li class="flex gap-3"><i
+                                class="bi bi-check-circle-fill text-primary text-xl"></i><span><strong>Free In-Home
+                                    Estimate</strong> - Accurate pricing upfront</span></li>
+                    </ul>
+                </div>
+                <div data-aos="fade-left">
+                    <img src="https://placehold.co/500x500/fef9e6/d32f2f?text=Local+Moving+Equipment"
+                        alt="Local moving equipment" class="rounded-2xl shadow-xl w-full">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SERVICE AREAS ==================== -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-5 lg:px-8">
+            <div class="text-center mb-12" data-aos="fade-up">
+                <h2 class="font-poppins font-bold text-3xl lg:text-4xl text-accent">Local Moving Service Areas</h2>
+                <p class="text-gray-500 mt-3">We serve these cities and surrounding areas</p>
+            </div>
+            <div class="grid md:grid-cols-4 gap-4 text-center">
+                <div class="p-3" data-aos="fade-up"><i class="bi bi-building text-primary"></i>
+                    <p class="font-medium mt-1">Downtown</p>
+                </div>
+                <div class="p-3" data-aos="fade-up" data-aos-delay="20"><i class="bi bi-tree text-primary"></i>
+                    <p class="font-medium mt-1">Suburban Areas</p>
+                </div>
+                <div class="p-3" data-aos="fade-up" data-aos-delay="40"><i class="bi bi-building text-primary"></i>
+                    <p class="font-medium mt-1">Apartment Complexes</p>
+                </div>
+                <div class="p-3" data-aos="fade-up" data-aos-delay="60"><i class="bi bi-house text-primary"></i>
+                    <p class="font-medium mt-1">Residential Neighborhoods</p>
+                </div>
+                <div class="p-3" data-aos="fade-up" data-aos-delay="80"><i class="bi bi-briefcase text-primary"></i>
+                    <p class="font-medium mt-1">Business Districts</p>
+                </div>
+                <div class="p-3" data-aos="fade-up" data-aos-delay="100"><i class="bi bi-shop text-primary"></i>
+                    <p class="font-medium mt-1">Shopping Centers</p>
+                </div>
+                <div class="p-3" data-aos="fade-up" data-aos-delay="120"><i class="bi bi-hospital text-primary"></i>
+                    <p class="font-medium mt-1">Medical Facilities</p>
+                </div>
+                <div class="p-3" data-aos="fade-up" data-aos-delay="140"><i class="bi bi-mortarboard text-primary"></i>
+                    <p class="font-medium mt-1">University Campuses</p>
+                </div>
+            </div>
+            <p class="text-center text-gray-500 text-sm mt-6" data-aos="fade-up">*Don't see your area? Call us — we
+                likely serve your location!</p>
+        </div>
+    </section>
+
+    <!-- ==================== LOCAL MOVING TIPS ==================== -->
+    <section class="py-16 bg-light">
+        <div class="max-w-7xl mx-auto px-5 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right">
+                    <img src="https://placehold.co/500x450/fef9e6/d32f2f?text=Moving+Preparation+Tips"
+                        alt="Moving preparation tips" class="rounded-2xl shadow-xl w-full">
+                </div>
+                <div data-aos="fade-left">
+                    <h2 class="font-poppins font-bold text-3xl text-accent mb-4">Tips for Your Local Move</h2>
+                    <div class="space-y-3">
+                        <div class="flex gap-3"><i
+                                class="bi bi-calendar-check text-primary text-xl"></i><span><strong>Book Early for
+                                    Weekends</strong> - Saturday moves fill up fast</span></div>
+                        <div class="flex gap-3"><i class="bi bi-parking text-primary text-xl"></i><span><strong>Secure
+                                    Parking</strong> - Reserve parking for the moving truck</span></div>
+                        <div class="flex gap-3"><i class="bi bi-elevator text-primary text-xl"></i><span><strong>Reserve
+                                    the Elevator</strong> - For apartment moves, book the service elevator</span></div>
+                        <div class="flex gap-3"><i class="bi bi-box-seam text-primary text-xl"></i><span><strong>Pack an
+                                    Essentials Box</strong> - Items you'll need immediately</span></div>
+                        <div class="flex gap-3"><i class="bi bi-tag text-primary text-xl"></i><span><strong>Label Boxes
+                                    by Room</strong> - Makes unpacking much faster</span></div>
+                        <div class="flex gap-3"><i class="bi bi-people text-primary text-xl"></i><span><strong>Be
+                                    Present on Moving Day</strong> - To answer questions and direct placement</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SAME-DAY MOVING ==================== -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-5 lg:px-8">
+            <div class="bg-primary/10 rounded-3xl p-10 text-center" data-aos="zoom-in">
+                <i class="bi bi-clock text-5xl text-primary"></i>
+                <h2 class="font-poppins font-bold text-3xl text-accent mt-4">Need to Move Today?</h2>
+                <p class="text-gray-600 mt-2 mb-6">Same-day moving services available! Call us for immediate
+                    availability.</p>
+                <a href="tel:[PHONE]"
+                    class="inline-block bg-primary text-white px-8 py-3 rounded-full font-bold hover:bg-primary-dark transition">Call
+                    Now for Same-Day Move →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== QUOTE FORM ==================== -->
+    <section class="py-16 bg-primary">
+        <div class="max-w-3xl mx-auto px-5 text-center">
+            <h2 class="font-poppins font-bold text-3xl text-white mb-4">Get Your Local Moving Quote</h2>
+            <p class="text-white/90 mb-8">Fast, free estimate with no obligation</p>
+            <div class="bg-white rounded-2xl p-8 shadow-xl">
+                <div class="grid md:grid-cols-2 gap-4">
+                    <input type="text" placeholder="Full Name" class="px-4 py-3 rounded-lg border border-gray-200">
+                    <input type="tel" placeholder="Phone" class="px-4 py-3 rounded-lg border border-gray-200">
+                    <input type="email" placeholder="Email" class="px-4 py-3 rounded-lg border border-gray-200">
+                    <input type="text" placeholder="Current Address"
+                        class="px-4 py-3 rounded-lg border border-gray-200">
+                    <input type="text" placeholder="New Address"
+                        class="px-4 py-3 rounded-lg border border-gray-200 col-span-2">
+                    <select class="px-4 py-3 rounded-lg border border-gray-200">
+                        <option>Select Home Size</option>
+                        <option>Studio</option>
+                        <option>1 Bedroom</option>
+                        <option>2 Bedroom</option>
+                        <option>3 Bedroom</option>
+                        <option>4+ Bedroom</option>
+                    </select>
+                    <input type="text" placeholder="Preferred Move Date"
+                        class="px-4 py-3 rounded-lg border border-gray-200">
+                </div>
+                <button
+                    class="mt-6 bg-primary text-white px-8 py-3 rounded-full font-bold hover:bg-primary-dark transition w-full">Get
+                    Free Quote</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-accent text-white pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-5 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <i class="bi bi-truck text-3xl text-primary"></i>
+                        <span class="font-poppins font-bold text-2xl">Swift<span class="text-primary">Move</span></span>
+                    </div>
+                    <p class="text-gray-300 text-sm leading-relaxed">Reliable moving services since 2012. Veteran-owned
+                        and operated with a commitment to excellence.</p>
+                </div>
+                <div>
+                    <h4 class="font-poppins font-bold text-lg mb-4">Contact Info</h4>
+                    <ul class="space-y-3 text-gray-300">
+                        <li class="flex items-center gap-2"><i class="bi bi-telephone text-primary"></i> <a
+                                href="tel:[PHONE]" class="hover:text-primary">[PHONE]</a></li>
+                        <li class="flex items-center gap-2"><i class="bi bi-envelope text-primary"></i> <a
+                                href="mailto:[EMAIL]" class="hover:text-primary">[EMAIL]</a></li>
+                        <li class="flex items-center gap-2"><i class="bi bi-geo-alt text-primary"></i> [ADDRESS]</li>
+                        <li class="flex items-center gap-2"><i class="bi bi-clock text-primary"></i> [HOURS]</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-poppins font-bold text-lg mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="about.html" class="hover:text-primary transition">About Us</a></li>
+                        <li><a href="faq.html" class="hover:text-primary transition">FAQ</a></li>
+                        <li><a href="terms.html" class="hover:text-primary transition">Terms of Service</a></li>
+                        <li><a href="privacy.html" class="hover:text-primary transition">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-poppins font-bold text-lg mb-4">Newsletter</h4>
+                    <p class="text-gray-300 text-sm mb-3">Get moving tips & exclusive offers</p>
+                    <div class="flex">
+                        <input type="email" placeholder="Your email"
+                            class="flex-1 px-4 py-2 rounded-l-xl text-dark outline-none">
+                        <button class="bg-primary px-5 rounded-r-xl hover:bg-primary-dark transition"><i
+                                class="bi bi-send"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-white/20 mt-10 pt-6 text-center text-gray-400 text-sm">
+                <p>© 2025 SwiftMove Moving Company. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Button -->
+    <a href="tel:[PHONE]"
+        class="fixed bottom-6 right-6 bg-primary text-white p-4 rounded-full shadow-2xl hover:bg-primary-dark transition-all z-50 group">
+        <i class="bi bi-telephone-fill text-xl group-hover:animate-pulse"></i>
+    </a>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 800, once: true, offset: 100 });
+        const toggleBtn = document.getElementById('mobileMenuToggle');
+        const mobileMenu = document.getElementById('mobileMenu');
+        if (toggleBtn) toggleBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    </script>
+</body>
+
+</html>
